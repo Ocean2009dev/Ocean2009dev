@@ -29,9 +29,9 @@ Hiện tại, mình đang **tìm kiếm cơ hội Fresher** để được học
 ---
 
 ## 📫 Liên hệ
-- Email: **ocean.dev@example.com**
-- GitHub: [github.com/ocean1999](https://github.com/ocean1999)
-- LinkedIn: [linkedin.com/in/ocean1999](https://linkedin.com/in/ocean1999)
+- Email: **npduong2009@gmail.com**
+- GitHub: [[github.com/ocean1999](https://github.com/ocean1999)](https://github.com/Ocean2009dev)
+- LinkedIn: [[linkedin.com/in/ocean1999](https://linkedin.com/in/ocean1999)](https://www.linkedin.com/in/%C4%91%E1%BA%A1i-d%C6%B0%C6%A1ng-8907a2379/)
 
 ---
 
